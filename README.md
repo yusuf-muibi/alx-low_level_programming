@@ -41,7 +41,7 @@ Each folder holds one project. Run a solution with `gcc -Wall -Werror -Wextra -p
 
 ## Notes
 
-This repository is my coursework. The task descriptions belong to ALX, so only my solutions are kept here.
+The task descriptions belong to ALX and are not kept here.
 
 ## Author
 
